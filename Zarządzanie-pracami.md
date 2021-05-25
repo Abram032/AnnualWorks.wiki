@@ -1,14 +1,14 @@
 # Zawartość
 
-- [Dostępne akcje](#Dostępne_akcje)
-- [Listy prac studentów](#Listy_prac_studentów)
-- [Formularz dodawania i edycji prac](#Formularz_dodawania_i_edycji_prac)
-- [Formularz dodawania i edycji recenzji](#Formularz_dodawania_i_edycji_recenzji)
-- [Formularz wystawienia oceny](#Wystawianie_ocen)
+- [Dostępne akcje](#Dostępne-akcje)
+- [Listy prac studentów](#Listy-prac-studentów)
+- [Formularz dodawania i edycji prac](#Formularz-dodawania-i-edycji-prac)
+- [Formularz dodawania i edycji recenzji](#Formularz-dodawania-i-edycji-recenzji)
+- [Formularz wystawienia oceny](#Wystawianie-ocen)
 
-# Dostępne_akcje
+# Dostępne-akcje
 
-Definicje grup takich jak pracownik, student itp. zostały opisane w sekcji - [Opis dostępów i uprawnień](Opis_dostępów_i_uprawnień.md)
+Definicje grup takich jak pracownik, student itp. zostały opisane w sekcji - [Opis dostępów i uprawnień](Opis-dostępów-i-uprawnień)
 
 Grupy, które nie zostały opisane w niektórych sekcjach poniżej np. Dodawanie prac a studenci, oznacza, że dana grupa nie posiada żadnego uprawnienia ani dostępu do danej akcji.
 
@@ -73,5 +73,5 @@ Grupy, które nie zostały opisane w niektórych sekcjach poniżej np. Dodawanie
 ### Pracownik - Promotor
 > System automatycznie oblicza średnią ocen z recenzji oraz wpisuje ją jako końcową ocenę w systemie. Istnieje możliwość wystąpienia konfliktu w przypadku jeżeli średnia wartość ocen nie wyniesie 2, 3, 3.5, 4, 4.5 lub 5, a na przykład 4.75. W takim przypadku ocena nie będzie mogła być później zaimprotowana do systemu USOS. Jeżeli dojdzie do konfliktu, promotor pracy otrzyma dodatkową akcję, która pozwoli mu na wystawienie końcowej oceny. Jej wybór powinen być wspólną decyzją promotora oraz recenzenta danej pracy. Po wybraniu końcowej oceny, nie ma możliwości jej edycji.
 
-# Listy_prac_studentów
+# Listy-prac-studentów
 
