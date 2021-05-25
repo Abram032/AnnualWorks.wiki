@@ -11,7 +11,6 @@ Sesja użytkownika trwa maksymalnie 1 godzinę. Po upływie tego czasu użytkown
 
 # Grupy uprawnień
 ## Administratorzy
----
 W systemie przydzielony jest jeden główny administrator, który jest określony w pliku konfiguracyjnym aplikacji. Nie może on zostać usunięty z systemu, a jego zmiana wymaga modyfikacji konfiguracji systemu i jego ponowne uruchomienie.
 
 Oprócz głównego administratora, w panelu administracyjnym można dodać dodatkowych administratorów. Mogą oni zostać usunięci lub zmienieni w dowolnym momencie.
@@ -19,24 +18,19 @@ Oprócz głównego administratora, w panelu administracyjnym można dodać dodat
 Osoba posiadająca uprawnienia administratora nie musi uczestniczyć w kursie, aby korzystać z systemu.
 
 ## Użytkownicy niestandardowi
----
 Mogą zostać dodani wyłącznie przez administratora systemu z poziomu panelu administracyjnego. Tak jak w przypadku administratora, osoba będąca użytkownikiem niestandardowym, nie musi uczestniczyć w kursie, aby korzystać z systemu. Zalecane jest jednak, aby taka osoba była pracownikiem.
 
 ## Prowadzący
----
 Jest to rola przydzielana automatycznie podczas logowania się do systemu. Tą rolę otrzyma użytkownik, który jest jedną z osób prowadzących kurs w systemie USOS.
 
 ## Pracownicy
----
 Pracownikiem jest osoba posiadająca przynajmniej jedną z wymienionych ról:
 - Prowadzący
 - Użytkownik niestandardowy
 - Administrator
 
 ## Studenci
----
 Jest to rola przydzielana automatycznie podczas logowania się do systemu. Tę rolę otrzyma osoba, która jest jednym z uczestników kursu.
 
 ## Nieznany użytkownik
----
 Osoba, która nie uczestniczy w kursie, ani nie jest pracownikiem. Nie otrzyma ona dostępu do systemu.
