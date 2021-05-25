@@ -1,1 +1,0 @@
-## W jaki sposób zgłaszać błędy

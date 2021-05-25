@@ -1,3 +1,4 @@
+# Zawartość
 ## Informacje ogólne
 
 - Informacje o systemie
