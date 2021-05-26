@@ -65,3 +65,70 @@ Grupy, które nie zostały opisane w niektórych sekcjach poniżej np. Dodawanie
 
 # Listy prac studentów
 
+Listy prac można znaleźć na stronie domowej systemu po zalogowaniu się.
+
+## Moje prace
+> Jest to lista dostępna głównie dla uczestników kursów, czyli studentów. Autorzy prac będę mogli tam znaleść swoje prace z obecnego semestru.
+
+## Promowane prace
+> Lista widoczna dla osób będących prowadzącymi zajęcia. Znajdują się na niej wszystkie prace, które dodali do systemu w danym semestrze.
+
+## Recenzowane prace
+> Lista widoczna dla wszystkich pracowników. Znajdują się na niej wszystkie prace, których dana osoba jest recenzentem w danym semestrze.
+
+## Semestralne prace
+> Pojedyncza lista ze wszystkimi pracami w danym semestrze.
+
+Przykład wyglądu list prac:
+![Lista prac](theses-list.png)
+
+# Formularz dodawania i edycji prac
+
+## Limity i wymagania
+
+- Tytuł - Pole wymagane, maksymalny limit znaków wynosi 1000.
+- Autorzy - Pole wymagane, maksymalnie można dodać dwóch autorów. Lista zawiera wszystkich studentów uczestniczących w kursie w danym momencie.
+- Abstrakt - Pole wymagane, maksymalny limit znaków wynosi 4000.
+- Słowa kluczowe - Pole wymagane, maksymalnie można dodać 10 słów kluczowych, każde z nich może zawierać maksymalnie 255 znaki. Istniejące słowa kluczowe mogą zostać wybrane z listy. Można również dodawać nowe słowa kluczowe oddzielając je średnikiem `;` na końcu, a następnie wybierając nowe słowo z listy lub naciskając klawisz `tab`.
+- Recenzent - Pole wymagane, zawiera listę wszystkich prowadzących dany kurs, administratorów oraz użytkowników niestandardowych.
+- Plik - Pole wymagane, przyjmowany format pliku to `.pdf`, a maksymalny rozmiar wynosi 10MB.
+
+## Akcje
+
+- Zapisz pracę - zapisuje pracę i przenosi na widok szczegółów
+- Zapisz pracę i zrecenzuj - zapisuje pracę i przenosi na widok nowej recenzji
+
+
+Przykład wypełnionego formularza z pracą:
+![Formularz z pracą](thesis-form.png)
+# Formularz dodawania i edycji recenzji
+
+## Limity i wymagania
+
+Lista pytań oraz ich wymagalność jest konfigurowana z poziomu panelu administracyjnego (prace nad tą funkcjonalnością trwają). Są jednak limity określone przez bazę danych.
+
+- Odpowiedź - wymagalność zależna od pytania, limit znaków 2500.
+- Ocena - wymagana
+
+## Akcje
+
+- Zapisz recenzję - zapisuje recenzję bez zatwierdzania i przenosi na widok szczegółów pracy. Nie ma wymogu wypełnienia wszystkich wymaganych pytań, aby zapisać recenzję. Edycję można wznowić w dowolnym momencie.
+- Zapisz i zatwierdź recenzję - zapisuje recenzję oraz zatwierdza ją i przenosi na widok szczegółów. Wszystkie wymagane pola muszą zostać uzupełnione oraz ocena musi być wpisana, aby zatwierdzić pracę. Po zatwierdzeniu nie ma możliwości dalszej edycji recenzji.
+
+Przykład wypełnionego formularza recenzji:
+![Formularz recenzji](review.png)
+
+# Formularz wystawienia oceny
+
+W szczególnych przypadkach gdy dojdzie do konfliktu ocen, opisanego wyżej w sekcji [wystawiania oceny końcowej](##Wystawienie-oceny-końcowej) dostępny będzie również dodatkowy formularz. Znajduje się on na szczegółach pracy, pod akcją `wystaw ocenę`.
+
+Przykład widoku szczegółów pracy z występującym konfliktem ocen:
+
+![Szczegóły pracy z konfliktem ocen](thesis-details-conflict.png)
+
+Na górze dostępna jest akcja wystawienia oceny, widoczna tylko dla promotora danej pracy.
+
+
+Okno zatwierdzania oceny:
+
+![Okno zatwierdzania oceny](grade-confirmation.png)
