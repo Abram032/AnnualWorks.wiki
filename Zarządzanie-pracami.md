@@ -4,7 +4,7 @@
 - [Listy prac studentów](#Listy-prac-studentów)
 - [Formularz dodawania i edycji prac](#Formularz-dodawania-i-edycji-prac)
 - [Formularz dodawania i edycji recenzji](#Formularz-dodawania-i-edycji-recenzji)
-- [Formularz wystawienia oceny](#Wystawianie-ocen)
+- [Formularz wystawienia oceny](#Formularz-wystawienia-oceny)
 
 # Dostępne akcje
 
@@ -68,16 +68,16 @@ Grupy, które nie zostały opisane w niektórych sekcjach poniżej np. Dodawanie
 Listy prac można znaleźć na stronie domowej systemu po zalogowaniu się.
 
 ## Moje prace
-> Jest to lista dostępna głównie dla uczestników kursów, czyli studentów. Autorzy prac będę mogli tam znaleść swoje prace z obecnego semestru.
+Jest to lista dostępna głównie dla uczestników kursów, czyli studentów. Autorzy prac będę mogli tam znaleść swoje prace z obecnego semestru.
 
 ## Promowane prace
-> Lista widoczna dla osób będących prowadzącymi zajęcia. Znajdują się na niej wszystkie prace, które dodali do systemu w danym semestrze.
+Lista widoczna dla osób będących prowadzącymi zajęcia. Znajdują się na niej wszystkie prace, które dodali do systemu w danym semestrze.
 
 ## Recenzowane prace
-> Lista widoczna dla wszystkich pracowników. Znajdują się na niej wszystkie prace, których dana osoba jest recenzentem w danym semestrze.
+Lista widoczna dla wszystkich pracowników. Znajdują się na niej wszystkie prace, których dana osoba jest recenzentem w danym semestrze.
 
 ## Semestralne prace
-> Pojedyncza lista ze wszystkimi pracami w danym semestrze.
+Pojedyncza lista ze wszystkimi pracami w danym semestrze.
 
 Przykład wyglądu list prac:
 ![Lista prac](theses-list.png)
@@ -120,7 +120,7 @@ Przykład wypełnionego formularza recenzji:
 
 # Formularz wystawienia oceny
 
-W szczególnych przypadkach gdy dojdzie do konfliktu ocen, opisanego wyżej w sekcji [wystawiania oceny końcowej](##Wystawienie-oceny-końcowej) dostępny będzie również dodatkowy formularz. Znajduje się on na szczegółach pracy, pod akcją `wystaw ocenę`.
+W szczególnych przypadkach gdy dojdzie do konfliktu ocen, opisanego wyżej w sekcji [wystawiania oceny końcowej](#Wystawienie-oceny-końcowej) dostępny będzie również dodatkowy formularz. Znajduje się on na szczegółach pracy, pod akcją `wystaw ocenę`.
 
 Przykład widoku szczegółów pracy z występującym konfliktem ocen:
 
